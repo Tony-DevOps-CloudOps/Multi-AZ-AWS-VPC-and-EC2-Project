@@ -15,18 +15,5 @@ provider "aws" {
   region = var.region1
 }
 
-terraform {
-  required_version = "1.17.1"
-
-  cloud {
-
-    organization = "maya-diana"
-
-    workspaces {
-      name = "terraform_cloud"
-    }
-  }
-}
-
 
 
